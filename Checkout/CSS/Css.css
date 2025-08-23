@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+/* Section 1 */
+div .header-img{
+    display: block;
+    height: 320px;
+    background-image: url("Background/Rectangle\ 1.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.content-img div:first-child{
+    margin-top: 63px;
+}
+.content-img p {
+    font-size: 48px;
+}
+/* Section 1 */
+/* Section 2 */
+.color{
+    color: #B88E2F;
+}
+div.line{
+    border: 0.5px solid #D9D9D9;
+}
+div.circle{
+    width: 15px;
+    height: 15px;
+    background-color: black;
+    border-radius: 100%;
+}
+button.buy-form{
+    width: 200px;
+    height: 50px;
+    border: 1px solid black;
+    background-color: transparent;
+    margin: 30px auto;
+}
+/* Section 2 */
+/* Section 3 */
+.details{
+    font-size: 32px;
+}
+.details-1{
+    font-size: 20px;
+}
+.bg_section{
+    background-color: #FAF4F4;
+}
+/* Section 3 */
+/* Footer */
+div .footer-part-1{
+    margin-top: -70px;
+}
+div .footer-part-2{
+    margin-top: -210px;
+}
+.footer-part-2 input{
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid black;
+}
+.footer-part-2 input:focus{
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none
+}
+.footer-part-2 button{
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid black;
+}
+.line-footer{
+    width: 75%;
+    margin: 0 auto;
+    border-top: 2px solid #D9D9D9;
+}
+/* Footer */
+
